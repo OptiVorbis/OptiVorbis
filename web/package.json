@@ -34,7 +34,7 @@
     "mini-css-extract-plugin": "2.10.2",
     "postcss": "8.5.34",
     "postcss-loader": "8.2.2",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "svg-inline-loader": "0.8.2",
     "tailwindcss": "4.3.3",
     "ts-loader": "9.6.2",

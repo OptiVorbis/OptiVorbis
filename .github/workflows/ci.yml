@@ -47,7 +47,7 @@ jobs:
           persist-credentials: false
 
       - name: 🧰 Install MSRV toolchain
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
         with:
           toolchain: ${{ env.MSRV }}
 
@@ -103,7 +103,7 @@ jobs:
           persist-credentials: false
 
       - name: 🧰 Install Rust toolchain
-        uses: dtolnay/rust-toolchain@6a52aad76a94a5fbc50d567bb5be24419801c1fb # nightly
+        uses: dtolnay/rust-toolchain@433b34784f5b975f1a98afdfcd8723899f9db394 # nightly
         with:
           target: ${{ matrix.target }}
           components: rust-src, rustfmt, clippy
@@ -205,7 +205,7 @@ jobs:
           persist-credentials: false
 
       - name: 🧰 Install Rust toolchain
-        uses: dtolnay/rust-toolchain@6a52aad76a94a5fbc50d567bb5be24419801c1fb # nightly
+        uses: dtolnay/rust-toolchain@433b34784f5b975f1a98afdfcd8723899f9db394 # nightly
         with:
           components: rust-src
 
